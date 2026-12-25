@@ -1,0 +1,5 @@
+[
+  {"op": "import", "id": "original", "file": "Aurora.glb"},
+  {"op": "edit", "id": "closer", "scene": "@original", "look": {"zoom": 1.08, "exposure": 0.35}},
+  {"op": "compare", "scene": "@original", "other": "@closer", "frame": 24, "width": 960, "samples": 12}
+]

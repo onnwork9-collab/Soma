@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.glb binary
+*.png binary
+*.webp binary
+*.lock text eol=lf
+Notices/*.txt -text

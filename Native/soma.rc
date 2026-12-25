@@ -1,0 +1,32 @@
+1 24 "soma.manifest"
+1 VERSIONINFO
+ FILEVERSION 3,0,0,1
+ PRODUCTVERSION 3,0,0,1
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0x2L
+ FILEOS 0x40004L
+ FILETYPE 0x1L
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "040904b0"
+  BEGIN
+   VALUE "CompanyName", "Neuronn\0"
+   VALUE "ProductName", "Soma\0"
+   VALUE "ProductVersion", "3.0.0-beta.1\0"
+   VALUE "FileVersion", "3.0.0-beta.1\0"
+   VALUE "LegalCopyright", "Copyright (c) 2026 Neuronn\0"
+#ifdef SOMA_AGENT
+   VALUE "FileDescription", "Soma renderer and agent measurement service\0"
+   VALUE "OriginalFilename", "SomaAgent.exe\0"
+#else
+   VALUE "FileDescription", "Soma native renderer\0"
+   VALUE "OriginalFilename", "Soma.exe\0"
+#endif
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x0409, 1200
+ END
+END

@@ -1,0 +1,20 @@
+{
+  "studio": {
+    "adjusted": {},
+    "native_controls": true,
+    "original": {
+      "addPS": "7699b54e6132ec005cae70d880ad5a57d3d754110a552e82518c0f48dbb77544",
+      "filmPS": "f6a596eb0bd7f27d2c55fab924091b0b5a911c793d50d6523c16308a7df11c11",
+      "quadVS": "8684c86a8308d9650e1abdf7e9613007d74ca7977214d1fdf2bc1c5c176c2284",
+      "shadowVS": "08e0a785266077ff1e4fa18f67842d53b97e3c1fff2699def9e4da171b7781ab",
+      "stagePS": "82827785af85e7282ec076f9334620fde4763dc381c8b57b35c55fb2189553f1",
+      "stageVS": "c99398c80dc8ad9b36364ca5d8d97f77c0de130eab819c4c1e23c22b2a5c4334"
+    },
+    "sources": {
+      "Player/compile.py": "8402193b5ccf35369af44bcd152ddffe0366ff6f07ce7e03960017859a57be3d",
+      "Tools/direction.hlsl": "1131a8ff4ee23b9f2d13541a9e43233366eb4d08bbbeb82ad9bcb7389eb9e912",
+      "Tools/studio.hlsl": "f28a082ee042811c1ae0ce153752ef3c4ea999f5a03d8123b670f09b46c1805f"
+    },
+    "track": "camera"
+  }
+}

@@ -1,0 +1,13 @@
+.venv/
+*.pyc
+__pycache__/
+Native/*.exe
+Scenes/
+Scratch/
+Renders/
+Proof/
+Session/
+Inbox/*
+!Inbox/README.txt
+Release/
+*.mp4
