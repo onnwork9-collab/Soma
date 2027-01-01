@@ -1,7 +1,27 @@
 # Soma by Neuronn
 
-**A native Windows renderer for artists and software agents.**  
-3.0.0-beta.1 | Direct3D 11 | Windows x64 | [MIT](LICENSE)
+**A native Windows renderer for artists and software agents.**
+
+## Soma Studio Beta 23
+
+[Download the Windows beta](https://github.com/onnwork9-collab/Soma/releases/tag/v3.0.0-beta.23) | [Install the agent command](Studio/Agent/Install23.md) | [Source and examples](Studio/README.md) | [MIT](LICENSE)
+
+Give an agent a JSON scene or a local OBJ mesh. Studio supplies the shaders, places three soft lights by default and renders on a Direct3D 11 GPU. Beta 23 adds transparent shadows, rectangular lights and surface maps. The Studio workflow supports rigid objects and moving cameras. Use 64-bit Windows and Python 3.11 or later.
+
+~~~powershell
+py -3.11 -m venv .soma
+.\.soma\Scripts\python.exe -m pip install https://github.com/onnwork9-collab/Soma/releases/download/v3.0.0-beta.23/neuronn_soma_studio-3.0.0b23-py3-none-win_amd64.whl
+.\.soma\Scripts\soma-studio.exe new Study
+.\.soma\Scripts\soma-studio.exe frame Study/scene.json --out Study/test.png --width 960
+~~~
+
+![Studio camera rendered in Soma at 1080p](https://github.com/onnwork9-collab/Soma/releases/download/v3.0.0-beta.23/Studio-Camera.png)
+
+[Camera scene](Studio/Examples/Studio/Showcase.json) | [Motion test](https://github.com/onnwork9-collab/Soma/releases/download/v3.0.0-beta.23/Studio-Form.mp4) | [Glass test](https://github.com/onnwork9-collab/Soma/releases/download/v3.0.0-beta.23/Glass-test.png)
+
+## Original Soma Beta 1
+
+The following films and setup instructions apply to the original Beta 1 package. Studio uses its own installer and [agent commands](Studio/Agent/Studio.md).
 
 | [SOMA Nocturne](https://github.com/onnwork9-collab/Soma/releases/download/v3.0.0-beta.1/SOMA-Nocturne-1080p.mp4) | [Reef Nine](https://github.com/onnwork9-collab/Soma/releases/download/v3.0.0-beta.1/Reef-Nine-1080p.mp4) |
 |:---|:---|

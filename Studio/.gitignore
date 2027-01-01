@@ -1,0 +1,6 @@
+/Native/*.exe
+/Native/Video/*.exe
+/Player/Studio/Compiled/
+/Delivery/
+__pycache__/
+*.pyc

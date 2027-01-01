@@ -1,0 +1,64 @@
+{
+  "objects": [
+    {
+      "shape": "mesh",
+      "file": "Form.obj",
+      "material": {
+        "preset": "copper",
+        "roughness": 0.19,
+        "color": "#f3ac86"
+      },
+      "motion": {
+        "pivot": [
+          0,
+          2.56,
+          0
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "degrees": 83
+      }
+    },
+    {
+      "shape": "plane",
+      "size": [
+        950,
+        950
+      ],
+      "material": {
+        "preset": "concrete",
+        "color": "#253540",
+        "variation": 0.05
+      }
+    }
+  ],
+  "frames": 72,
+  "camera": {
+    "eye": [
+      -6.2,
+      6.8,
+      12.0
+    ],
+    "target": [
+      0,
+      2.73,
+      0
+    ],
+    "end_eye": [
+      2.3,
+      4.7,
+      13.3
+    ],
+    "fov": 34,
+    "end_fov": 36
+  },
+  "samples": 48,
+  "world": {
+    "top": "#e0efff",
+    "bottom": "#354751",
+    "strength": 0.4
+  }
+}
